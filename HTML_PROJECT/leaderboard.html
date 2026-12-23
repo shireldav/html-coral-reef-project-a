@@ -1,0 +1,145 @@
+<html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+
+    <style>
+        #home_icon{
+            position: absolute;
+            top: 0px;
+            left: 10px;
+        }
+
+        #bubbles{
+            position: absolute;
+            left: 20px;
+        }
+        .main_txt{
+            text-align: center;
+        }
+            
+        table, th, td{
+            backdrop-filter: blur(10px);         
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 7px;
+        }
+
+        body{  
+         display: flex;
+        justify-content: center; /* מרכז אופקית */
+        align-items: center;     
+        background: linear-gradient(180deg, rgb(16, 197, 210), rgb(4, 139, 201), rgb(16, 207, 210));
+        background-size: 100% 400%;
+        animation: "water_bg" 5s ease infinite;
+        color: blanchedalmond;
+        text-shadow: 4px 4px 4px rgb(132, 183, 255);
+    }
+    
+     @keyframes water_bg{
+    0% { background-position: 50% 0%; }
+    50% { background-position:  50% 100%; }
+    100% { background-position: 50% 0%;}
+    }
+
+
+
+    </style>
+
+</head>
+<body>
+    <a href="home.html">
+    <img id="home_icon" src="/Images Desktop/home_icon.png" alt="home_icon" height="80px" width="80px">
+    </a>
+
+    <img id="bubbles" src="/Images Desktop/bubble.gif" alt="bubble" height="600px">
+
+
+    <div class="main_txt">
+
+    <h1>LEADERBOARD</h1>
+
+    
+    <p>points ranking score</p>
+
+     <table>
+        <tr>
+            <th>Username</th>
+            <th>Score (pts)</th>
+            <th>Continent</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+          
+        </tr>
+        <tr>
+            <td>Shalom!HaDagig</td>
+            <td>4705</td>
+            <td>Asia</td>
+            <td>21</td>
+
+        </tr>
+        <tr>
+            <td>Dimitri0us</td>
+            <td>3060</td>
+            <td>Europe</td>
+            <td>26</td>
+        </tr>
+        <tr>
+            <td>Abraham</td>
+            <td>2989</td>
+            <td>Asia</td>
+            <td >23</td>
+
+        </tr>
+        <tr>
+            <td>Vasiliy</td>
+            <td>2500</td>
+            <td>Antartica</td>
+            <td>30</td>
+
+        </tr>
+        <tr>
+            <td>Toxicity_ofTcity</td>
+            <td>2001</td>
+            <td>North America</td>
+            <td>59</td>
+
+        </tr>
+        <tr>
+            <td>Vadim_2.0</td>
+            <td>2000</td>
+            <td>Africa</td>
+            <td>19</td>
+
+        </tr>
+        <tr>
+            <td>Stanislav</td>
+            <td>1984</td>
+            <td>Europe</td>
+            <td>17</td>
+
+        </tr>
+        <tr>
+            <td>JohnDough</td>
+            <td>1200</td>
+            <td>Australia</td>
+            <td>39</td>
+
+        </tr>
+        <tr>
+            <td>3r3nJægar</td>
+            <td>854</td>
+            <td>Europe</td>
+            <td>19</td>
+
+        </tr>
+    </table>
+    </div>
+
+
+
+
+</body>
+</html>

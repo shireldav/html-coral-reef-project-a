@@ -1,0 +1,204 @@
+<html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+
+        body{
+            background: linear-gradient(rgb(194, 229, 241), rgb(148, 255, 243), rgb(7, 104, 184), rgb(4, 80, 121));
+            color: rgb(51, 110, 0);
+            text-shadow: 4px 2px 4px rgb(139, 255, 255);
+            background-size: 100% 400%;
+            animation: "water_bg" 6s ease infinite;
+        }
+               @keyframes water_bg{
+              0% { background-position: 50% 0%; }
+              50% { background-position:  50% 100%; }
+              100% { background-position: 50% 0%;}
+               }
+
+        .tabtop{
+            display: block;
+            background-color: rgb(0, 11, 79);
+            height: 120px ;
+            width: 100%;
+            text-shadow: none;
+        }
+         table, td{
+            position: sticky;
+            border-collapse:separate;
+            border-spacing: 15px 0;
+            padding: 15px;
+        }
+         td:hover{
+            background-color: rgb(56, 56, 203);
+            position: sticky;
+            
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        .social{
+            height: 50px;
+            width: 70px; 
+            margin: 3px;
+        }
+        img:hover{
+            transform: scale(1.05);
+        }
+        div.footer0{
+             position: relative;
+             left: 0;
+             bottom: 0;
+             width: 100%;
+             height: 75px;
+             background-color: rgb(0, 2, 142);
+             color: wheat;
+             text-align: left;
+             padding: 2px;
+        }
+
+        h1{
+            text-align: center;
+        }
+        div.main_txt{
+            text-align: center;
+        }
+        #game_link{
+            color: rgb(255, 245, 215);
+
+        }
+        div.game_linkdiv:hover{
+            color: rgb(50, 42, 165);
+            text-decoration-line: underline;
+            text-decoration-style: wavy;
+            text-decoration-thickness: 2px;
+     
+        }
+        span{
+            text-shadow: none;
+        }
+        #fish{
+            position: absolute;
+            top: 450px;
+            left: 10px;
+            height: 250px ;
+            width: 250px;
+        }
+          #parrotfish
+        {
+        position: absolute;
+        top:35%;
+        right:10%;
+        animation-name: "parrotfish";
+        animation-duration: 20s;
+        animation-iteration-count: infinite;
+
+    }
+     @keyframes parrotfish{
+        0%{right: 10px;}
+        15%{right: 100px; top: 300px;}
+        30%{top: 900px; rotate: -90deg;}
+        50%{ rotate: 90deg;}
+        100%{ right: 1400px; top:200px;}
+    }
+
+        
+
+
+    </style>
+</head>
+
+<body>
+    <div class="tabtop">
+       <table>
+        <tr>
+            <th><img src="/Images Desktop/ai_logo_html2.png" alt="ai_logo_html2" height="95px" width="100px" id="logo"></th>
+            <td> <a href="home.html">Home</a> </td>
+            <td> <a href="register.html">Register</a> </td>
+            <td> <a href="info_game.html">Game Info</a> </td>
+            <td> <a href="animation.html">Game</a> </td>
+            <td> <a href="contactus.html">Contact Us</a> </td>
+            <td> <a href="leaderboard.html">Leaderboard</a> </td>
+            <td> <a href="dev_about.html">About us</a> </td>
+            </tr>
+       </table>
+
+    </div>
+
+    <div class="main_txt">
+        <br>
+
+    <h1 id="mask">Welcome to the ReefQuest</h1>
+    <p>A science-inspired underwater game where you explore the Gulf of Eilat coral reef, meet fascinating fish, and discover real marine facts — one dive at a time.</p>
+<br><br>
+    <h2>An Underwater Adventure</h2>
+    <p>Swim through coral gardens, uncover hidden reef life, and learn the science behind one of
+     <br> the most unique ecosystems in the Red Sea.</p>
+<br>
+    <h2>Quick Intro</h2>
+    <p>The Gulf of Eilat is full of colorful fish, strange survival strategies, and delicate coral habitats.
+     <br> This project brings that world into an interactive game — combining exploration,
+      <br> discovery, and real reef knowledge in a way that feels unmistakably real .</p>
+<br>
+    <h2>What You’ll Find Here</h2>
+        <p>* Discover reef fish (with punny names and real traits)</p>
+        <p>* Learn scientific facts without it feeling like homework</p>
+        <p>* Collect discoveries and unlock knowledge as you progress</p>
+
+<br>
+    <h2>Ready to Dive In?</h2>
+    <p>Whether you’re here for the game mechanisms, the visuality, or the science — welcome underwater.
+     <br><br><i><u>The reef is waiting.</u></i></p>
+
+     <br><br>
+
+     <div class="game_linkdiv">
+     <a href="animation.html" id="game_link">Play the Game</a>
+     </div>
+<br><br><br><br>
+     <h3>Explore • Learn • Unlock</h3>
+
+    </div>
+<footer>
+    <div class="footer0">
+    <span style="text-align: bottom-left;">follow us on</span>
+    <a href="https://www.instagram.com">
+        <img src="/Images Desktop/instagram_logo.jpg" alt="instagram_logo" class="social" id="instagram">
+    </a>
+    <a href="https://web.whatsapp.com">
+        <img src="/Images Desktop/whatsapp_logo.jpg" alt="whatsapp_logo" class="social" id="whatsapp">
+    </a>
+    <a href="https://www.facebook.com">
+        <img src="/Images Desktop/facebook_logo.jpg" alt="facebook_logo" class="social" id="facebook">
+    </a>
+    <a href="https://x.com">
+        <img src="/Images Desktop/x_logo.jpg" alt="x_logo" class="social" id="x">
+    </a>
+</div>
+</footer>
+
+
+ 
+    <img src="/Images Desktop/parrotfish.gif" alt="parrotfish" id="parrotfish" height="150">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,241 @@
+<html>
+<html lang="en">
+<head>
+  
+    <title>Document</title>
+
+    <style>
+        body{
+              background: radial-gradient(circle, rgb(3, 121, 200),  rgb(15, 225, 190), rgb(0, 170, 222));
+              background-size: 200% 200%; 
+              background-position: center;
+              background-repeat: no-repeat;
+              animation: "bg_ani" 8s ease infinite;
+              color: rgb(56, 33, 0);
+              text-shadow: 4px 4px 4px rgb(0, 0, 192);
+              color: antiquewhite;
+        }
+            
+        @keyframes bg_ani {
+        0% {
+        background-position: 0% 0%;
+        }
+        50% {
+        background-position: 100% 100%;
+        }
+        100% {
+        background-position: 0% 0%;
+        }
+    }
+
+          .tabtop{
+            display: block;
+            background-color: rgb(0, 11, 79);
+            height: 120px ;
+            width: 100%;
+            text-shadow: none;
+        }
+        input, textarea{
+            opacity: 50%;
+            font-family: sans-serif;
+            font-size: small;
+        }
+
+         table, td{
+            position: sticky;
+            border-collapse:separate;
+            border-spacing: 15px 0;
+            padding: 15px;
+        }
+         td:hover{
+            background-color: rgb(56, 56, 203);
+            position: sticky;
+            
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        .social{
+            height: 50px;
+            width: 70px; 
+            margin: 3px;
+        }
+        img:hover{
+            transform: scale(1.05);
+        }
+        div.footer0{
+             position: relative;
+             left: 0;
+             bottom: 0;
+             width: 100%;
+             height: 75px;
+             background-color: rgb(0, 2, 142);
+             color: wheat;
+             text-align: left;
+             padding: 2px;
+        }
+
+        
+
+        .contact{
+           width: 300px;
+           height: fit-content;
+           padding: 12px;
+           box-sizing: border-box;
+           margin-top: 6px;
+           margin-bottom: 16px;
+           resize: vertical;
+
+        }
+
+        div.contact1 {
+           max-width: 100%;
+           height: fit-content;
+           padding: 12px;
+           border: 3px dotted #493d00;
+           border-radius: 4px;
+           box-sizing: border-box;
+           margin-top: 6px;
+           margin-bottom: 16px;
+           resize: vertical;
+        }
+        
+        div.buttons{
+            word-spacing: 15px;
+        }
+        
+        div.text_ani{
+        position: absolute;
+        top:600px;
+        right:400px; 
+        animation-name: "text_ani";
+        animation-duration: 8s;
+        animation-iteration-count: 1;
+        font-size:xx-large;
+        font-weight: bold;
+        }
+
+        @keyframes text_ani{
+            0% {transform: rotate(-45deg);
+            top: 300px;}
+            50% {transform: rotate(45deg);
+            right: 300px;
+            top: 200px;}
+            80% {transform: rotateZ(90deg);
+            top: 500px;
+            right: 350px;}
+            100% {transform: rotateZ(90deg);
+            top: 500px;
+            right: 350px;}
+        }
+
+        div.text1{
+        position: absolute;
+        top:600px;
+        right:350px; 
+        animation-name: "text1";
+        animation-delay: 5s;
+        animation-duration: 4s;
+        animation-iteration-count: 1;
+        font-size:xx-large;
+        font-weight: bold;
+        }
+
+        @keyframes text1{
+            0% {transform: rotate(-45deg);
+            top: 600px;}
+            100% {transform: rotate(45deg);
+            right: 300px;
+            top: 300px;}
+            }
+            input, #clipfile::file-selector-button, textarea{
+                color: blue;
+            }
+            label{
+                opacity: 100%
+            }
+
+        
+    
+
+    
+       
+
+    </style>
+</head>
+<body>
+
+    <div class="text_ani">Contact Us!</div>
+    <div class="text1">!</div>
+
+
+    <div class="tabtop">
+       <table>
+        <tr>
+            <th><img src="/Images Desktop/ai_logo_html2.png" alt="ai_logo_html2" height="95px" width="100px" id="logo"></th>
+            <td> <a href="home.html">Home</a> </td>
+            <td> <a href="register.html">Register</a> </td>
+            <td> <a href="info_game.html">Game Info</a> </td>
+            <td> <a href="animation.html">Game</a> </td>
+            <td> <a href="contactus.html">Contact Us</a> </td>
+            <td> <a href="leaderboard.html">Leaderboard</a> </td>
+            <td> <a href="dev_about.html">About us</a> </td>
+            </tr>
+       </table>
+
+    </div>
+<br>
+    
+    <form action="">
+    <div class="contact1">
+        <label for="sbj" class="contact">Subject</label>
+        <br>
+        <input type="text" name="sbj" id="sbj" class="contact" placeholder="Lorem ipsum dolor sit amet">
+<br><br>
+        <label for="msg">Message</label>
+        <br>
+        <textarea name="msg" id="msg" class="contact" placeholder="enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        style="height:200px; max-width: 300px;"></textarea>
+<br><br>
+        <label for="fullname" class="contact">Full Name</label>
+        <br>
+        <input type="text" name="fullname" id="fullname" class="contact" placeholder="John Doe">
+<br><br>
+        <label for="email">Email Address</label>
+        <br>
+        <input type="email" name="email" id="email" class="contact" placeholder="johnd@gmail.com">
+<br><br>
+        <label for="clipfile">add files</label>
+        <input type="file" name="clipfile" id="clipfile">
+    </div>
+    <br>
+
+    <div class="buttons">
+        <input type="submit" name="submit" id="submit" value="submit" style="opacity: 100%;">
+
+        <input type="reset" name="reset" id="reset" value="reset" style="opacity: 100%;">
+    </div>
+
+    </form>
+    <br><br>
+
+     <div class="footer0" style="opacity: 100%;">
+    <span style="text-align: bottom-left;">follow us on</span>
+    <a href="https://www.instagram.com">
+        <img src="/Images Desktop/instagram_logo.jpg" alt="instagram_logo" class="social" id="instagram">
+    </a>
+    <a href="https://web.whatsapp.com">
+        <img src="/Images Desktop/whatsapp_logo.jpg" alt="whatsapp_logo" class="social" id="whatsapp">
+    </a>
+    <a href="https://www.facebook.com">
+        <img src="/Images Desktop/facebook_logo.jpg" alt="facebook_logo" class="social" id="facebook">
+    </a>
+    <a href="https://x.com">
+        <img src="/Images Desktop/x_logo.jpg" alt="x_logo" class="social" id="x">
+    </a>
+</div>
+
+
+</body>
+</html>

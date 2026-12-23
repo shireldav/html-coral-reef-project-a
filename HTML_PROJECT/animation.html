@@ -1,0 +1,245 @@
+<html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        .tabtop{
+            display: block;
+            background-color: rgb(0, 11, 79);
+            height: 120px ;
+            width: 100%;
+        }
+         td:hover{
+            background-color: rgb(56, 56, 203);
+            position: sticky;
+         }
+          #home_icon{
+            position: absolute;
+            top: 0px;
+            left: 10px;
+        }
+
+
+     body{
+       background-image: url("/Images Desktop/coral_reef_bg.png"); 
+       background-size: cover;
+       overflow-y: hidden;
+    }
+    #mark{
+         position: absolute;
+        top: 0px;
+        right: 10px;
+        height: 60px ;
+        width: 60px;
+
+    }
+
+   
+
+    #parrotfish, #parrotfishtxt
+        {
+        position: absolute;
+        top:35%;
+        right:10%;
+        animation-name: "parrotfish";
+        animation-duration: 14s;
+        animation-iteration-count: infinite;
+    }
+    
+    #zaharon, #zaharontxt{
+        position: absolute;
+        top:35%;
+        right:10%; 
+        animation-name: "zaharon";
+        animation-duration: 30s;
+        animation-iteration-count: infinite;
+    }
+    
+    #khashmelan_parsi, #khashmelantxt{
+        position: absolute;
+        top:10%;
+        left:10px; 
+        animation-name: "khashmelan_parsi";
+        animation-duration: 20s;
+        animation-iteration-count: infinite;
+    }
+    
+    #parparon, #parparontxt{
+        height: 100px;
+        width: 150px;
+        position: absolute;
+        top:10%;
+        right:0%; 
+        animation-name: "parparon";
+        animation-duration: 14s;
+        animation-iteration-count: infinite;
+    }
+    
+    #olive_turtle, #olive_turtletxt{
+        position: absolute;
+        top:35%;
+        right:10%; 
+        animation-name: "olive_turtle";
+        animation-duration: 60s;
+        animation-iteration-count: infinite;
+    }
+    
+    #dafduf, #dafduftxt{
+        position: absolute;
+        top:40%;
+        right:100%; 
+        animation-name: "dafduf";
+        animation-duration: 20s;
+        animation-iteration-count: infinite;
+    }
+    
+    #violin_shark, #violin_sharktxt{
+        position: absolute;
+        top:20%;
+        right:10%; 
+        animation-name: "violin_shark";
+        animation-duration: 25s;
+        animation-iteration-count: infinite;
+    }
+    
+    #flutefish, #flutefishtxt{
+        position: absolute;
+        top:75%;
+        left:0%; 
+        animation-name: "flutefish";
+        animation-duration: 12s;
+        animation-iteration-count: infinite;
+    }
+
+    @keyframes parrotfish{
+        0%{right: 10px;}
+        100%{right: 1400px;}
+    }
+     @keyframes zaharon{
+        0%{right: 10px;}
+        0%{top: 100px;}
+        20%{top: 300px;}
+        50%{top: 200px;}
+        100%{right: 1400px;}
+        100%{top: 400px;}
+    }
+     @keyframes khashmelan_parsi{
+        0%{top: 600px;}
+        100%{top: 0px;}
+    }
+     @keyframes parparon{
+        0%{right: 10px;}
+        100%{right: 1400px;}
+    }
+     @keyframes olive_turtle{
+        0%{right: 0px;}
+        0%{top: 0px;}
+        100%{right: 3000px;}
+        100%{top: 1000px;}
+
+    }
+     @keyframes dafduf{
+        0%{left: 0px;}
+        100%{left: 1400px;}
+    }
+     @keyframes violin_shark{
+        0%{right: 10px;}
+        0%{top: 20px;}
+        50%{right: 700px;}
+        50%{top: 700px;}
+        100%{right: 1400px;}
+        100%{top: 0px;}
+        
+    }
+     @keyframes flutefish{
+        0%{left: 0px;}
+        100%{left: 1400px;}
+    }
+  
+     div.txt1{
+    opacity: 0%;
+    display: flex;
+    text-align: justify;
+    height: fit-content;
+   }
+   
+   #parrotfishtxt, #zaharontxt, #khashmelantxt, #parparontxt, #olive_turtletxt, #dafduftxt, #violin_sharktxt, #flutefishtxt, #stonefishtxt{
+    opacity: 0%;
+   }
+   #parrotfish:hover, #zaharon:hover, #kashmelan_parsi:hover, #parparon:hover, #olive_turtle:hover, #dafduf:hover, #violin_shark:hover, #flutefish:hover, #stonefish:hover{
+    opacity: 0%;
+   }
+   #parrotfishtxt:hover, #zaharontxt:hover, #khashmelantxt:hover, #parparontxt:hover, #olive_turtletxt:hover, #dafduftxt:hover, #violin_sharktxt:hover, #flutefishtxt:hover, #stonefishtxt:hover{
+    opacity: 100%
+   }
+  
+    </style>
+</head>
+
+<body>
+      <a href="home.html">
+    <img id="home_icon" src="/Images Desktop/home_icon.png" alt="home_icon" height="80px" width="80px">
+    </a>
+
+    <a href="https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%9B%D7%99%D7%A0%D7%95%D7%A0%D7%99%D7%9D">
+    <img src="/Images Desktop/parrotfish.gif" alt="parrotfish" id="parrotfish" height="150">
+        <img src="/Images Desktop/parrotfishtxt.gif" alt="parrotfishtxt" id="parrotfishtxt" height="150">
+    </a>
+
+    <a href="https://he.wikipedia.org/wiki/%D7%96%D7%94%D7%A8%D7%95%D7%9F_%D7%94%D7%93%D7%95%D7%A8">
+    <img src="/Images Desktop/zaharon.gif" alt="zaharon" id="zaharon" height="150">
+        <img src="/Images Desktop/zaharontxt.gif" alt="zaharontxt" id="zaharontxt" height="150">
+    </a>
+    
+    <a href="https://he.wikipedia.org/wiki/%D7%97%D7%A9%D7%9E%D7%9C%D7%9F_%D7%A4%D7%A8%D7%A1%D7%99">
+    <img src="/Images Desktop/khashmelan_parsi.gif" alt="khashmelan_parsi" id="khashmelan_parsi" height="150">
+        <img src="/Images Desktop/khashmelantxt.gif" alt="khashmelantxt" id="khashmelantxt" height="150">
+    </a>
+    
+    <a href="https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A4%D7%A8%D7%95%D7%9F_(%D7%A1%D7%95%D7%92)">
+    <img src="/Images Desktop/parparon.gif" alt="parparon1" id="parparon" height="150">
+        <img src="/Images Desktop/parparontxt.gif" alt="parparontxt" id="parparontxt" height="150">
+     </a>
+     
+     <a href="https://he.wikipedia.org/wiki/%D7%A6%D7%91_%D7%99%D7%9D_%D7%96%D7%99%D7%AA%D7%A0%D7%99">
+    <img src="/Images Desktop/olive_turtle.gif" alt="olive_turtle" id="olive_turtle" height="150">
+        <img src="/Images Desktop/olive_turtletxt.gif" alt="olive_turtletxt" id="olive_turtletxt" height="150">
+    </a>
+    
+    <a href="https://he.wikipedia.org/wiki/%D7%93%D7%A4%D7%93%D7%95%D7%A3_%D7%94%D7%A4%D7%A1%D7%99%D7%9D">
+    <img src="/Images Desktop/dafduf.gif" alt="dafduf" id="dafduf" height="150">
+        <img src="/Images Desktop/dafduftxt.gif" alt="dafduftxt" id="dafduftxt" height="150">
+    </a>
+    
+    <a href="https://he.wikipedia.org/wiki/%D7%9B%D7%99%D7%A0%D7%95%D7%A8%D7%99%D7%AA_%D7%9B%D7%93%D7%AA-%D7%A8%D7%90%D7%A9">
+    <img src="/Images Desktop/violin_shark.gif" alt="violin_shark" id="violin_shark" height="150">
+        <img src="/Images Desktop/violin_sharktxt.gif" alt="violin_sharktxt" id="violin_sharktxt" height="150">
+    </a>
+    
+    <a href="https://he.wikipedia.org/wiki/%D7%97%D7%9C%D7%99%D7%9C%D7%95%D7%9F_%D7%97%D7%9C%D7%A7">
+    <img src="/Images Desktop/flutefish.gif" alt="flutefish" id="flutefish" height="150">
+        <img src="/Images Desktop/flutefishtxt.gif" alt="flutefishtxt" id="flutefishtxt" height="150">
+    </a>
+    
+    <a href="https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%95%D7%A9%D7%9D">
+    <img src="/Images Desktop/stonefish.png" alt="stonefish" id="stonefish" height="100" style="position: absolute; top: 450px; left: 10px;">
+        <img src="/Images Desktop/stonefishtxt.gif" alt="stonefishtxt" id="stonefishtxt" height="100" style="position: absolute; top: 450px; left: 10px;">
+    </a>
+
+    <a href="icons.html">
+    <img itemid="mark" src="/Images Desktop/mark.png" alt="mark" id="mark">
+    </a>
+
+  
+
+
+
+
+
+
+
+
+
+</body>
+</html>
